@@ -1,1 +1,3 @@
-Welcome to the Open_Docking_Lab_Handbook wiki!
+Welcome to the Open Docking Lab_Handbook wiki!
+
+Use the links on the right-hand side to navigate.
